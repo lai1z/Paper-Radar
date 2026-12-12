@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-11T16:54:51.042127+00:00",
-  "run_url": "https://github.com/lai1z/Paper-Radar/actions/runs/48828517700",
+  "checked_at": "2026-12-12T15:56:28.548444+00:00",
+  "run_url": "https://github.com/lai1z/Paper-Radar/actions/runs/48993487866",
   "mode": "daily",
   "latest_publication_date": "2026-11-30",
   "latest_paper_count": 28,
   "published_this_run": false,
   "source_count": 662,
   "digest_source": "abstract",
-  "pending_paper_count": 522
+  "pending_paper_count": 526
 }
